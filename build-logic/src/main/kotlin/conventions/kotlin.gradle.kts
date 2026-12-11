@@ -2,7 +2,6 @@ package conventions
 
 plugins {
     kotlin("multiplatform")
-    `project-report`
 }
 
 kotlin {
