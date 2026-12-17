@@ -26,7 +26,7 @@ jobs:
           distribution: temurin
           java-version: 17
       - name: Set up gradle
-        uses: gradle/actions/setup-gradle@3f131e8634966bd73d06cc69884922b02e6faf92 # v6.2.0
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
       # On a Linux host, Apple targets are skipped automatically; this runs the JVM/JS/Wasm/Linux
       # tests, compiles the remaining targets, and runs ktlint, detekt and the ABI check.
       - name: Check
@@ -51,7 +51,7 @@ jobs:
           distribution: temurin
           java-version: 17
       - name: Set up gradle
-        uses: gradle/actions/setup-gradle@3f131e8634966bd73d06cc69884922b02e6faf92 # v6.2.0
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
       # Apple targets can only be tested on a macOS host; the rest is covered by the Linux job.
       - name: Test Apple targets
         run: ./gradlew macosArm64Test iosSimulatorArm64Test tvosSimulatorArm64Test watchosSimulatorArm64Test
@@ -68,7 +68,7 @@ jobs:
           distribution: temurin
           java-version: 17
       - name: Set up gradle
-        uses: gradle/actions/setup-gradle@3f131e8634966bd73d06cc69884922b02e6faf92 # v6.2.0
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
       # mingwX64 tests only run on a Windows host.
       - name: Test Windows targets
         run: ./gradlew mingwX64Test jvmTest
