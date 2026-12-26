@@ -119,8 +119,8 @@ All Kotlin targets. The implementation is pure common code with zero dependencie
 | JVM | `jvm` |
 | JS | `js` |
 | Wasm | `wasmJs`, `wasmWasi` |
-| macOS / iOS | `macosX64`, `macosArm64`, `iosArm64`, `iosX64`, `iosSimulatorArm64` |
-| watchOS / tvOS | `watchosArm32`, `watchosArm64`, `watchosX64`, `watchosSimulatorArm64`, `watchosDeviceArm64`, `tvosArm64`, `tvosX64`, `tvosSimulatorArm64` |
+| macOS / iOS | `macosArm64`, `iosArm64`, `iosX64`, `iosSimulatorArm64` |
+| watchOS / tvOS | `watchosArm64`, `watchosSimulatorArm64`, `watchosDeviceArm64`, `tvosArm64`, `tvosSimulatorArm64` |
 | Linux / Windows | `linuxX64`, `linuxArm64`, `mingwX64` |
 | Android Native | `androidNativeArm32`, `androidNativeArm64`, `androidNativeX86`, `androidNativeX64` |
 
